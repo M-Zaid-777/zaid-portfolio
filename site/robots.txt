@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://m-zaid-777.github.io/zaid-portfolio/sitemap.xml
