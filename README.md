@@ -69,7 +69,7 @@ Additional work includes CRM and SSO integrations, field service, warehouse sync
 - **Phone:** [+92 313 478 3707](tel:+923134783707)
 - **LinkedIn:** [linkedin.com/in/zaid-odoo](https://www.linkedin.com/in/zaid-odoo)
 - **GitHub:** [M-Zaid-777](https://github.com/M-Zaid-777)
-- **CV:** [Download PDF](https://zbk.bytelegions-7324.chatgpt.site/Zaid-Bin-Khalid-CV.pdf)
+- **CV:** [Download PDF](https://m-zaid-777.github.io/zaid-portfolio/Zaid-Bin-Khalid-CV.pdf)
 
 ---
 
