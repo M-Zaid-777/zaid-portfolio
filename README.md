@@ -94,7 +94,7 @@ The website is deployed using **GitHub Actions**.
 - Deployment branch: `main`
 - Hosting: GitHub Pages
 
-The workflow runs automatically when changes are pushed to `main), and can also be started manually from the repository’s **Actions** tab.
+The workflow runs automatically whenever changes are pushed to the `main` branch. It can also be started manually from the repository’s **Actions** tab.
 
 For the initial setup, GitHub Pages must use **Settings → Pages → Build and deployment → GitHub Actions**.
 
