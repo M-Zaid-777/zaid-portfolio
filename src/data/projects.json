@@ -1,0 +1,314 @@
+[
+  [
+    "Fresh Meat",
+    "Byte Legions · Pakistan / UK",
+    "Manufacturing",
+    "Odoo 19 manufacturing and fulfillment work across barcode palletizing, secondary units, lot traceability, carton labels and supplier receiving. Extended the packing-station screen, scale input options, supplier onboarding, B2B ordering and Fresho and Track-POD integration workflows."
+  ],
+  [
+    "DTF Transfer Management · Jake Owen",
+    "Byte Legions · Odoo 18 Enterprise",
+    "ERP & automation",
+    "Quantity-based sales pricing, a bulk variant wizard with stock visibility and attribute filters, due dates, QR labels, reverse logo synchronization and CSV support. Deployed to the live environment."
+  ],
+  [
+    "Intercompany migration · Mac McAdams",
+    "Byte Legions · Odoo 16 → 19",
+    "ERP & automation",
+    "Database and custom addon migration, RFQ project fields and buyer task automation with duplicate prevention, OWL attendance kiosk updates, QWeb invoices, maintenance templates, and intercompany invoice and payment automation."
+  ],
+  [
+    "OneEightyOne theme · Stefan",
+    "Byte Legions · Odoo 19",
+    "Web & portals",
+    "Built an Odoo 19 website theme with SCSS design tokens, 15+ responsive QWeb snippets, a mega menu, showcase and careers pages, carousels and website-builder options. Updated the careers widget for Odoo's newer interaction framework and tested its dynamic job listings."
+  ],
+  [
+    "LiveInHelper · Raza Hasan",
+    "Byte Legions",
+    "Integrations",
+    "SSO integration with Odoo Sign, contract and recipient creation, webinar ICS and Google Calendar invitations, email-triggered CRM workflows and contact API automation."
+  ],
+  [
+    "Field service · Arthur Edelhoff",
+    "Byte Legions · Odoo 18",
+    "ERP & automation",
+    "Field-service and project task improvements, task deduplication, Documents attachment handling, sequences, subtasks, chatter and access behavior."
+  ],
+  [
+    "Boomin Autos",
+    "Byte Legions",
+    "ERP & reporting",
+    "Implemented an Odoo dispatch receipt register with incoming and outgoing models, views and access rules. Built a branded invoice PDF addon covering header artwork, payment details, totals, balance, watermark and page layout."
+  ],
+  [
+    "Helpdesk & invoicing · Tim Saxen",
+    "Byte Legions",
+    "ERP & automation",
+    "Helpdesk workflow implementation, timesheet grouping, yearly discounts, automated invoicing, invoice report customization and translation fixes."
+  ],
+  [
+    "ROM website helpdesk",
+    "Byte Legions",
+    "Web & portals",
+    "Built and refined website quote and helpdesk forms that route customer requests into Odoo tickets, CRM leads and contacts. Added team-specific form views, corrected ticket and homepage flows, and deployed selected content changes to staging and production."
+  ],
+  [
+    "Big Jerry’s Fencing",
+    "Visiomate · USA",
+    "Integrations",
+    "Two-way Vonage SMS, Outlook Sent Items synchronization and communication histories on customer and sales records. Charts.js dashboards for sales, CRM, invoices and quotations.",
+    [
+      "Client website",
+      "https://bigjerrysfencing.com/"
+    ]
+  ],
+  [
+    "Bolt Restaurant",
+    "Visiomate · Pakistan",
+    "POS & retail",
+    "Configurable POS receipts, kitchen displays and tickets, FBR reporting automation, mobile authentication and order APIs, employee restrictions, location stock visibility, stock alerts and demand-driven transfers and manufacturing orders.",
+    [
+      "Client location",
+      "https://maps.app.goo.gl/zTgwxiEtXmUWxge69"
+    ]
+  ],
+  [
+    "Kitab House",
+    "Visiomate · USA",
+    "POS & retail",
+    "Shelf-to-location warehouse hierarchy, product lot and box numbering, Excel purchase-line import, currency recalculation, multi-image product widget, stock alerts and location-aware POS controls.",
+    [
+      "Client location",
+      "https://maps.app.goo.gl/EZWTmMKiUmJvp9Sh7"
+    ]
+  ],
+  [
+    "EcoZohm",
+    "Visiomate · USA",
+    "Integrations",
+    "Sales-to-purchase and project task automation, a customer portal for sales order generation, and EasyPost integration for shipping rates, labels and tracking.",
+    [
+      "Client website",
+      "https://ecozohmquotes.com/"
+    ]
+  ],
+  [
+    "Lotus Trading Ltd",
+    "Visiomate · Trinidad and Tobago",
+    "Manufacturing",
+    "Product-level material consumption tracking across multiple raw materials, with inventory movement visibility and internal transfer workflows.",
+    [
+      "Client website",
+      "https://www.lotustradingltd.com/"
+    ]
+  ],
+  [
+    "Ektefa HRMS integration",
+    "Visiomate · Saudi Arabia",
+    "Integrations",
+    "Secure payroll-to-accounting API integration for salary, loan, allowance and deduction journal entries. Traceable API logs with user-level visibility.",
+    [
+      "Odoo app listing",
+      "https://apps.odoo.com/apps/modules/17.0/ektefa_hrms"
+    ]
+  ],
+  [
+    "Renewell Water Co.",
+    "Visiomate · Ireland",
+    "Integrations",
+    "Responsive subscription website pages and GoCardless integration for recurring and one-time direct debits, with Odoo accounting reconciliation.",
+    [
+      "Client website",
+      "https://www.renewellwater.com/"
+    ]
+  ],
+  [
+    "Visioedge HR One",
+    "Visiomate · Pakistan",
+    "Integrations",
+    "External HR integration, role-based time-off approvals, dynamic task allocation and Firebase updates and push notifications for HR operations.",
+    [
+      "Company case study",
+      "https://www.visiomate.com/caseStudies/products/visioedge/"
+    ]
+  ],
+  [
+    "ReturnMe 24",
+    "Visiomate · Canada",
+    "ERP & automation",
+    "Odoo Online and Studio customizations for sales management, enhanced Kanban views, and automation for workflow statuses, notifications and documents."
+  ],
+  [
+    "TTI Testing Laboratories",
+    "Visiomate · Pakistan",
+    "ERP & automation",
+    "Implementation across sales, accounting, purchasing, HR, payroll and recruitment. ZKT biometric attendance integration and an employee portal for time-off requests and leave balances.",
+    [
+      "Client website",
+      "https://ttilabs.net/"
+    ]
+  ],
+  [
+    "Quran Academy",
+    "Visiomate · Pakistan",
+    "ERP & automation",
+    "Nonprofit workflows across HR, payroll, donation tracking and allocation, internal elections, accounting and contacts."
+  ],
+  [
+    "Visiomate ERP",
+    "Visiomate · Pakistan",
+    "ERP & automation",
+    "Recruitment, CRM, newsletter, events and authentication APIs. Job team management and employee/project reports comparing timesheets, allocated hours and additional hours.",
+    [
+      "Company website",
+      "https://www.visiomate.com/"
+    ]
+  ],
+  [
+    "Blue C Mobile",
+    "Visiomate · Singapore",
+    "Integrations",
+    "Aradial integration in Odoo 15 for invoices, credit notes and payments. Custom API logs, scheduled data retrieval, automated posting and invoice email delivery with PDF and Excel attachments.",
+    [
+      "Client website",
+      "https://www.blue-c-mobile.com/"
+    ]
+  ],
+  [
+    "Mushq",
+    "Visiomate · Pakistan",
+    "POS & retail",
+    "Custom addon migration from Odoo 14 to 16, inter-store stock requests with POS pop-up notifications, stock transfers, pricelist discounts and receipt customization."
+  ],
+  [
+    "QKing Shop",
+    "Visiomate",
+    "POS & retail",
+    "Configurable POS screens, dynamic receipts, vertical buttons and categories, product-variant popup grids and location-based stock quantities on product cards."
+  ],
+  [
+    "Italian Mall",
+    "Altapete Solutions · Pakistan",
+    "POS & retail",
+    "Branch-wise FBR integration, post-dated cheque and multi-vendor payments, withholding taxes, cheque books, purchasing rebates, multi-warehouse purchase lines, POS controls and PDF/Excel financial and inventory reports.",
+    [
+      "Client location",
+      "https://maps.app.goo.gl/GBgmZtAzt2aU5hq57"
+    ]
+  ],
+  [
+    "Multan Chemical Limited",
+    "Altapete Solutions · Pakistan",
+    "Manufacturing",
+    "Gas and cylinder pricing, serial-number traceability, analytic inventory distribution, propagation of order fields into inventory and invoices, and branch-level analytics and payments.",
+    [
+      "Client location",
+      "https://maps.app.goo.gl/6zpnzb82tKvDgst47"
+    ]
+  ],
+  [
+    "ZATCA e-invoicing · B2B & B2C",
+    "Altapete Solutions · Saudi Arabia",
+    "Integrations",
+    "Odoo Accounting and POS integration with XML generation, CSR and ECDSA authentication, API communication and B2C QR codes. Advance payment and invoice discount handling in e-invoice XML.",
+    [
+      "Odoo app listing",
+      "https://apps.odoo.com/apps/modules/16.0/zatca_einvoice_integration"
+    ],
+    [
+      "Watch demo",
+      "https://www.youtube.com/watch?v=M0VeNaogbV0&ab_channel=AltapeteSolutions"
+    ]
+  ],
+  [
+    "Shahina Co. logistics",
+    "Altapete Solutions · Saudi Arabia",
+    "Web & portals",
+    "Django logistics web application with JavaScript, jQuery, Charts.js and Bootstrap. Role-based dashboards for admins, salespeople and customers; Odoo XML-RPC integration and PDF reports.",
+    [
+      "Client location",
+      "https://maps.app.goo.gl/bNqCBr8oa5HiV1qbA"
+    ]
+  ],
+  [
+    "Obika Restaurant",
+    "Altapete Solutions · Saudi Arabia",
+    "POS & retail",
+    "Kitchen display and POS flows for dine-in, delivery and takeaway. Delivery order conversion for dispatch riders and a responsive English/Arabic eCommerce website.",
+    [
+      "Client website",
+      "https://www.obikasa.com/home/en"
+    ]
+  ],
+  [
+    "Amber Coffee Restaurant",
+    "Altapete Solutions · Saudi Arabia",
+    "Web & portals",
+    "Responsive bilingual English/Arabic Odoo storefront and kitchen screen customization for restaurant operations.",
+    [
+      "Client location",
+      "https://maps.app.goo.gl/PqL4MR2bkWzvUpeTA"
+    ]
+  ],
+  [
+    "Oracle accounting integration",
+    "Altapete Solutions · Saudi Arabia",
+    "Integrations",
+    "Automated creation of Odoo invoices, credit notes and debit notes using Oracle APIs to synchronize accounting records."
+  ],
+  [
+    "Riyal Motors Repair",
+    "Altapete Solutions · Saudi Arabia",
+    "ERP & automation",
+    "Analytic distributions in Repair and Inventory, plus service, repair/sales and lease/subscription reporting."
+  ],
+  [
+    "ZGH Enterprise reporting",
+    "Altapete Solutions · Saudi Arabia",
+    "ERP & automation",
+    "Odoo Enterprise General Ledger customization with analytic distributions and additional fields for financial reporting."
+  ],
+  [
+    "Byte ERP · Odoo 20 migration",
+    "Byte Legions · internal platform",
+    "Migration & security",
+    "Audited and adapted a 39-addon Odoo 18 Community package for Odoo 20 across CRM, projects, HR, reporting, dashboards and integrations. Corrected source-level compatibility and access-control issues, added regression tests and prepared a repeatable runtime test environment. Odoo 20 acceptance testing remains pending."
+  ],
+  [
+    "AI policy extraction · broker review",
+    "Byte Legions · Odoo 19 client project",
+    "AI & automation",
+    "Developed an Odoo 19 insurance-document review workflow that places AI-extracted policy values beside the source file. Broker corrections and approval feed the existing Master Policy process, with document classification, coverage rules and checks for insured names."
+  ],
+  [
+    "Odoo platform operations & recovery",
+    "Byte Legions · client platform",
+    "Infrastructure",
+    "Reviewed access, backups, monitoring and recovery for a DigitalOcean-hosted Odoo platform. Validated encrypted database and filestore backups, tested snapshot recovery in isolation, improved retention and documented remaining production handover checks."
+  ],
+  [
+    "Warehouse FTP integration",
+    "Byte Legions · logistics client",
+    "Integrations",
+    "Connected Odoo sales-order export and warehouse stock import through FTP. Verified SKU-to-variant matching, creation of missing products, quantity updates for a dedicated warehouse location and chatter messages for stock sync activity."
+  ],
+  [
+    "NaviCare sales order workspace",
+    "Byte Legions · Odoo 19 client project",
+    "ERP & automation",
+    "Built an Odoo 19 sales-order workspace with shipping, delivery, document and procurement views while retaining native order actions, lines, totals and chatter. Added custom fields, access-controlled document records and receipt, QC and lot details; verified the addon in a development environment."
+  ],
+  [
+    "Club Unity POS split billing",
+    "Byte Legions · Odoo 18 client project",
+    "POS",
+    "Fixed a split-bill table-release flow that could reset paid seat orders. Preserved finalized seats, made parent-table selection predictable, cleaned temporary duplicate orders and added focused tests. Validated the changes in a sandbox environment."
+  ],
+  [
+    "Byte ERP server relocation",
+    "Byte Legions · internal platform",
+    "Infrastructure",
+    "Restored Odoo 18 production and staging environments on Hetzner with their custom addons and filestore. Checked database-to-attachment integrity, service health and frontend assets, then documented the staged path toward Odoo 20 migration."
+  ]
+]

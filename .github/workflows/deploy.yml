@@ -25,6 +25,26 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v6
 
+      - name: Set up pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 11.25.0
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build static portfolio
+        run: pnpm build
+
+      - name: Check exported pages
+        run: pnpm check:export
+
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
         with:
@@ -33,7 +53,7 @@ jobs:
       - name: Upload static website
         uses: actions/upload-pages-artifact@v4
         with:
-          path: ./site
+          path: ./out
 
       - name: Deploy website
         id: deployment

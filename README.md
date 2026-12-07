@@ -73,47 +73,44 @@ Additional work includes CRM and SSO integrations, field service, warehouse sync
 
 ---
 
-## Run the Website Locally
+## Build and Preview
 
-This repository contains a plain static website in the `site/` directory. No Node.js build step is required to preview it.
+This repository contains the portfolio source and exports a static website. GitHub Pages serves the exported HTML, CSS, JavaScript and assets; no backend server is required.
 
-With Python 3 installed, run this command from the repository root:
+Install dependencies and start the local development server with:
 
-```bash
-python -m http.server 8000 --directory site
+```sh
+pnpm install --frozen-lockfile
+pnpm dev
 ```
 
-Then open [http://localhost:8000](http://localhost:8000).
+Build and check the static export with:
 
-## Deployment — GitHub Pages
+```sh
+pnpm build
+pnpm check:export
+```
 
-The website is deployed using **GitHub Actions**.
+The export is written to `out/`. Production builds use the `/zaid-portfolio` base path for GitHub Pages.
 
-- Workflow: [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml)
-- Published directory: `site/`
-- Deployment branch: `main`
-- Hosting: GitHub Pages
+## GitHub Pages Deployment
 
-The workflow runs automatically whenever changes are pushed to the `main` branch. It can also be started manually from the repository’s **Actions** tab.
-
-For the initial setup, GitHub Pages must use **Settings → Pages → Build and deployment → GitHub Actions**.
+The workflow in [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) builds the portfolio and deploys `out/` to GitHub Pages whenever `main` changes. GitHub Pages must use **Settings → Pages → Build and deployment → GitHub Actions**.
 
 ## Repository Structure
 
 ```text
 .
-├── .github/
-│   └── workflows/
-│       └── deploy.yml
-├── site/
-│   ├── index.html
-│   ├── 404.html
-│   ├── favicon.svg
-│   ├── robots.txt
-│   └── sitemap.xml
-└── README.md
+├── .github/workflows/deploy.yml
+├── public/Zaid-Bin-Khalid-CV.pdf
+├── scripts/check-export.mjs
+├── src/
+│   ├── app/
+│   ├── components/
+│   └── data/
+├── next.config.ts
+├── package.json
+└── pnpm-lock.yaml
 ```
-
----
 
 © Zaid Bin Khalid. All rights reserved.
