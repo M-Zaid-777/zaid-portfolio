@@ -61,3 +61,5 @@ html{scroll-padding-top:110px}
 .page-hero h1 em,.subpage-work h2 em{margin-left:.08em}
 textarea:focus-visible{outline:3px solid var(--accent);outline-offset:5px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* Responsive layouts for the archive and notes filters */ .work-controls{grid-template-columns:minmax(210px,2fr) repeat(3,minmax(155px,1fr))}.work-controls.notes-controls{grid-template-columns:minmax(220px,2fr) repeat(2,minmax(170px,1fr))}.writing-list .work-controls{margin-bottom:18px}.notes-results .writing-item:first-child{border-top:0;padding-top:26px}@media(max-width:800px){.work-controls,.work-controls.notes-controls{grid-template-columns:repeat(2,minmax(0,1fr))}.work-controls label:first-child{grid-column:1/-1}}@media(max-width:520px){.work-controls,.work-controls.notes-controls{grid-template-columns:1fr}.work-controls label:first-child{grid-column:auto}}
