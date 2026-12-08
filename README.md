@@ -16,8 +16,8 @@ The portfolio presents my professional experience, selected client projects, tec
 | Project | Area | Summary |
 |---|---|---|
 | Fresh Meat | Manufacturing · Odoo 19 | Barcode palletizing, secondary units of measure, lot traceability, carton labels and packing-station workflows, with fulfillment integrations. |
-| Jake Owen — DTF Transfer Management | Sales automation · Odoo 18 | Bulk product-variant wizard with stock visibility, quantity-based pricing, QR labels, due dates and CSV support. |
-| Mac McAdams — Intercompany Migration | Migration · Odoo 16–19 | Database and addon migration, RFQ workflow automation, attendance kiosk updates, invoice reporting and intercompany automation. |
+| Jake Owen: DTF Transfer Management | Sales automation · Odoo 18 | Bulk product-variant wizard with stock visibility, quantity-based pricing, QR labels, due dates and CSV support. |
+| Mac McAdams: Intercompany Migration | Migration · Odoo 16–19 | Database and addon migration, RFQ workflow automation, attendance kiosk updates, invoice reporting and intercompany automation. |
 | OneEightyOne | Website · Odoo 19 | Custom website theme with SCSS design tokens, responsive QWeb snippets, mega menu, showcase pages and careers functionality. |
 | Bolt Restaurant | POS · Odoo 16 | Kitchen display and ticket workflows, FBR reporting automation, mobile order APIs, employee restrictions and location-aware stock visibility. |
 | Big Jerry’s Fencing | Integrations | Vonage SMS integration, Outlook Sent Items synchronization and communication histories on customer and sales records. |
@@ -30,7 +30,7 @@ Additional work includes CRM and SSO integrations, field service, warehouse sync
 
 ## Professional Experience
 
-### Senior Odoo Developer — Byte Legions
+### Senior Odoo Developer at Byte Legions
 **July 2025 – Present · Lahore, Pakistan**
 
 - Develop and maintain Odoo Community and Enterprise solutions across client projects.
@@ -38,7 +38,7 @@ Additional work includes CRM and SSO integrations, field service, warehouse sync
 - Contribute to Odoo migrations, technical estimations, code reviews and developer interviews.
 - Work with international clients and coordinate technical delivery.
 
-### Python (Odoo) Developer — Visiomate
+### Python (Odoo) Developer at Visiomate
 **December 2023 – July 2025 · Lahore, Pakistan**
 
 - Customized Odoo Sales, Purchase, Accounting, POS, Inventory, Project and HR workflows.
@@ -55,13 +55,13 @@ Additional work includes CRM and SSO integrations, field service, warehouse sync
 
 ## Education & Certification
 
-- **BSc (Hons.) Computer Science** — University of Gujrat, Lahore Campus (2017–2021).
-- **Artificial Intelligence: Machine Learning and Deep Learning** — NAVTTC, Government of Pakistan.
+- **BSc (Hons.) Computer Science**, University of Gujrat, Lahore Campus (2017–2021).
+- **Artificial Intelligence: Machine Learning and Deep Learning**, NAVTTC, Government of Pakistan.
 
 ## Recognition
 
-- Employee of the Month — Visiomate, May 2024.
-- Employee of the Year — Visiomate, December 2024.
+- Employee of the Month at Visiomate, May 2024.
+- Employee of the Year at Visiomate, December 2024.
 
 ## Contact
 
@@ -70,47 +70,3 @@ Additional work includes CRM and SSO integrations, field service, warehouse sync
 - **LinkedIn:** [linkedin.com/in/zaid-odoo](https://www.linkedin.com/in/zaid-odoo)
 - **GitHub:** [M-Zaid-777](https://github.com/M-Zaid-777)
 - **CV:** [Download PDF](https://m-zaid-777.github.io/zaid-portfolio/Zaid-Bin-Khalid-CV.pdf)
-
----
-
-## Build and Preview
-
-This repository contains the portfolio source and exports a static website. GitHub Pages serves the exported HTML, CSS, JavaScript and assets; no backend server is required.
-
-Install dependencies and start the local development server with:
-
-```sh
-pnpm install --frozen-lockfile
-pnpm dev
-```
-
-Build and check the static export with:
-
-```sh
-pnpm build
-pnpm check:export
-```
-
-The export is written to `out/`. Production builds use the `/zaid-portfolio` base path for GitHub Pages.
-
-## GitHub Pages Deployment
-
-The workflow in [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) builds the portfolio and deploys `out/` to GitHub Pages whenever `main` changes. GitHub Pages must use **Settings → Pages → Build and deployment → GitHub Actions**.
-
-## Repository Structure
-
-```text
-.
-├── .github/workflows/deploy.yml
-├── public/Zaid-Bin-Khalid-CV.pdf
-├── scripts/check-export.mjs
-├── src/
-│   ├── app/
-│   ├── components/
-│   └── data/
-├── next.config.ts
-├── package.json
-└── pnpm-lock.yaml
-```
-
-© Zaid Bin Khalid. All rights reserved.
