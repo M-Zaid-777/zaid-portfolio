@@ -1,5 +1,7 @@
 const basePath = process.env.NODE_ENV === "production" ? "/zaid-portfolio" : "";
 
+export const byteLegions = { name: "Byte Legions", url: "https://bytelegions.com/" } as const;
+
 export const site = {
   name: "Zaid Bin Khalid",
   role: "Senior Python and Odoo Developer",
@@ -20,7 +22,7 @@ export const site = {
     { title: "Data and upgrades", description: "Python, PostgreSQL, Django, reports and migrations across Odoo versions." },
   ],
   experience: [
-    { dates: "2025 TO PRESENT", title: "Senior Odoo Developer", company: "Byte Legions", location: "Lahore", url: "" },
+    { dates: "2025 TO PRESENT", title: "Senior Odoo Developer", company: byteLegions.name, location: "Lahore", url: byteLegions.url },
     { dates: "2023 TO 2025", title: "Python Odoo Developer", company: "Visiomate", location: "Lahore", url: "https://www.visiomate.com/" },
     { dates: "2022 TO 2023", title: "Python Odoo Developer", company: "Altapete Solutions", location: "Lahore", url: "https://www.altapetesolutions.com/" },
     { dates: "2022", title: "Python Odoo Intern", company: "Altapete Solutions", location: "Lahore", url: "https://www.altapetesolutions.com/" },
