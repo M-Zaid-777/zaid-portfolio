@@ -4,7 +4,7 @@ import { projects } from "@/data/projects";
 
 export const metadata: Metadata = {
   title: "Work",
-  description: "Odoo, Python, integration, manufacturing, POS and web projects by Zaid Bin Khalid.",
+  description: "Client and university projects in Odoo, integrations, web applications, static websites and C++ by Zaid Bin Khalid.",
 };
 
 export default function Work() {
@@ -12,7 +12,7 @@ export default function Work() {
     <section className="page-hero wrap">
       <p className="eyebrow">01 / WORK</p>
       <h1>About my <em>work.</em></h1>
-      <p>Every project starts with understanding the people and processes behind it. Browse the systems I have built for teams across eight countries.</p>
+      <p>This archive brings together client work and projects I built at university. Use the filters to explore Odoo workflows, integrations, web applications, static websites and C++ programs.</p>
       <div className="page-shape" aria-hidden="true"><span>{projects.length}</span><small>PROJECTS</small></div>
     </section>
     <section className="work-story"><div className="wrap">
@@ -22,7 +22,7 @@ export default function Work() {
     </div></section>
     <section className="work-section subpage-work"><div className="wrap">
       <p className="eyebrow">THE PROJECTS</p>
-      <h2>Selected <em>experience.</em></h2>
+      <h2>Project <em>archive.</em></h2>
       <WorkProjects />
     </div></section>
   </main>;
