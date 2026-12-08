@@ -310,5 +310,64 @@
     "Byte Legions · internal platform",
     "Infrastructure",
     "Restored Odoo 18 production and staging environments on Hetzner with their custom addons and filestore. Checked database-to-attachment integrity, service health and frontend assets, then documented the staged path toward Odoo 20 migration."
+  ],
+  [
+    "Aamzon Deals",
+    "University project · Django, Python & SQLite",
+    "University projects",
+    "A Django web application that gathers product offers from Slickdeals and presents deal titles, prices, stores, ratings, images and source links. It uses Requests and Beautiful Soup for scraping and SQLite to store offers. The supplied project archive is missing its Django settings package, so it needs repair before it can run.",
+    ["GitHub repository", "https://github.com/M-Zaid-777/Aamzon-Deals"]
+  ],
+  [
+    "Bank Account System",
+    "University project · C++ console application",
+    "University projects",
+    "A Windows console program for creating and maintaining account-holder records. Its menu supports deposits, withdrawals, balance enquiries, and listing, updating or deleting accounts. Records are held in a linked list and clear when the program closes.",
+    ["GitHub repository", "https://github.com/M-Zaid-777/Bank-Account-System"]
+  ],
+  [
+    "Bus Reservation System",
+    "University project · C++ console application",
+    "University projects",
+    "A menu-based bus and passenger reservation program for routes, schedules, fares and seat allocation. An administrator can configure buses, and passengers can reserve seats and generate tickets. The demonstration supports five buses with 32 seat positions each.",
+    ["GitHub repository", "https://github.com/M-Zaid-777/Bus-Reservation-System"]
+  ],
+  [
+    "Lahore Graphic Solutions Website",
+    "University project · responsive web design",
+    "University projects",
+    "A responsive promotional website for Lahore Graphic Solutions, presenting its design services, clients, features, portfolio and contact information. The site uses HTML, CSS, JavaScript, Bootstrap and jQuery, with animated content and a rotating showcase.",
+    ["GitHub repository", "https://github.com/M-Zaid-777/Client-Portfolio-Web-Project_01"],
+    ["Live website", "https://m-zaid-777.github.io/Client-Portfolio-Web-Project_01/"]
+  ],
+  [
+    "InTechT Agency Website",
+    "University project · multi-page static website",
+    "University projects",
+    "A multi-page agency website built with HTML, CSS and JavaScript. It presents web, mobile, UI/UX, scraping and content services, alongside portfolio, team, FAQ and contact pages. The repository contains the frontend source; its forms need an external submission service or a server-side handler.",
+    ["GitHub repository", "https://github.com/M-Zaid-777/InTechT"],
+    ["Live website", "https://m-zaid-777.github.io/InTechT/"]
+  ],
+  [
+    "Maze Logistics Website",
+    "University project · Dutch-language static website",
+    "University projects",
+    "A small company website for Maze Logistics, with Dutch-language homepage, company information and service pages. It uses HTML, CSS, Bootstrap and local images. The supplied quote-request page is a placeholder and does not accept submissions.",
+    ["GitHub repository", "https://github.com/M-Zaid-777/Maze"],
+    ["Live website", "https://m-zaid-777.github.io/Maze/"]
+  ],
+  [
+    "MegaNews",
+    "University project · PHP news-site prototype",
+    "University projects",
+    "A PHP news-site prototype with public article, category, author and search layouts, plus admin screens for posts, categories and users. The supplied pages use sample content and provide a visual starting point for a news publishing system; storage and server-side admin workflows are not implemented.",
+    ["GitHub repository", "https://github.com/M-Zaid-777/MegaNews"]
+  ],
+  [
+    "Paigham Messaging Project",
+    "University project · PHP, mysqli & MySQL",
+    "University projects",
+    "A PHP messaging project with account pages, profile image uploads and chat backed by MySQL. The user list polls for online status and unread counts. It needs a PHP and database host, and the code should be reviewed for password storage, database queries and upload handling before public use.",
+    ["GitHub repository", "https://github.com/M-Zaid-777/Paigham"]
   ]
 ]
