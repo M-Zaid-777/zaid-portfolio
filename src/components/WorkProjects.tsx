@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import { ProjectClient } from "@/components/ProjectClient";
 import { projects } from "@/data/projects";
 
 const categories = [...new Set(projects.map(project => project.category))].sort((a, b) => a.localeCompare(b));
@@ -32,6 +33,6 @@ export function WorkProjects() {
       <label htmlFor="project-sort">Sort by<select id="project-sort" value={sort} onChange={event => setSort(event.target.value)}><option value="featured">Featured order</option><option value="title-asc">Title: A to Z</option><option value="title-desc">Title: Z to A</option><option value="category">Category</option></select></label>
     </div>
     <div className="work-results"><p role="status" aria-live="polite">Showing {visible.length} of {projects.length} projects</p>{hasFilters && <button type="button" onClick={clearFilters}>Clear filters</button>}</div>
-    {visible.length > 0 ? <div className="archive-grid">{visible.map(project => <article className="archive-card" key={project.slug}><span className="archive-meta">{project.client} · {project.category}</span><h3><Link href={`/work/${project.slug}/`}>{project.title} ↗</Link></h3><p>{project.description}</p></article>)}</div> : <div className="work-empty"><p>No projects match those filters.</p><button type="button" onClick={clearFilters}>Show all projects</button></div>}
+    {visible.length > 0 ? <div className="archive-grid">{visible.map(project => <article className="archive-card" key={project.slug}><span className="archive-meta"><ProjectClient client={project.client} /> · {project.category}</span><h3><Link href={`/work/${project.slug}/`}>{project.title} ↗</Link></h3><p>{project.description}</p></article>)}</div> : <div className="work-empty"><p>No projects match those filters.</p><button type="button" onClick={clearFilters}>Show all projects</button></div>}
   </>;
 }
