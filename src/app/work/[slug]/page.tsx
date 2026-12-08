@@ -38,7 +38,15 @@ export default async function ProjectPage({ params }: Props) {
     <div className="project-page-heading"><div><p className="eyebrow">{project.category.toUpperCase()} / PROJECT {String(project.id).padStart(2, "0")}</p><h1>{project.title}<span className="accent-dot">.</span></h1></div><p>{project.description}</p></div>
     <div className={`project-hero-graphic tone-${project.id % 4}`} aria-label={`${project.category} project illustration`} role="img"><span>{String(project.id).padStart(2, "0")}</span><strong>{project.category}</strong><i aria-hidden="true" /></div>
     <div className="project-page-info"><div><span>CLIENT / CONTEXT</span><p>{project.client}</p></div><div><span>AREA OF WORK</span><p>{project.category}</p></div>{project.links.length > 0 && <div><span>REFERENCE</span><p>{project.links.map(link => <a key={link.url} href={link.url} target="_blank" rel="noopener noreferrer">{link.label} ↗</a>)}</p></div>}</div>
-    {note && <section className="project-feature-note"><p className="eyebrow">BEHIND THE WORK</p><h2>{note.title}</h2><p>{note.text}</p><Link className="button text-button" href={`/writing/${note.slug}/`}>Read the project note ↗</Link></section>}
+    {note && <section className="project-feature-note">
+      <h2>What I worked on</h2>
+      <p>{note.work}</p>
+      <div className="note-project-link">
+        <h3 className="eyebrow">PROJECT NOTE</h3>
+        <p>{note.text}</p>
+        <Link className="button text-button" href={`/writing/${note.slug}/`}>{note.title} ↗</Link>
+      </div>
+    </section>}
     {related.length > 0 && <section className="related-projects"><p className="eyebrow">MORE IN {project.category.toUpperCase()}</p><h2>Related <em>projects.</em></h2><div>{related.map(item => <Link key={item.slug} href={`/work/${item.slug}/`}><span>{String(item.id).padStart(2, "0")}</span><strong>{item.title}</strong><span>↗</span></Link>)}</div></section>}
     <nav className="project-pager" aria-label="Project navigation"><Link href={`/work/${previous.slug}/`}>← <span>{previous.title}</span></Link><Link href={`/work/${next.slug}/`}><span>{next.title}</span> →</Link></nav>
   </article></main>;
