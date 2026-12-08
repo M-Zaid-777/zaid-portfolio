@@ -641,6 +641,142 @@ const projectNotes: ProjectNote[] = [
       },
     ],
   },
+  {
+    projectSlug: "41-aamzon-deals",
+    slug: "aamzon-deals-project",
+    title: "Collecting product offers from Slickdeals",
+    text: "Aamzon Deals explores how a web scraper can collect product offers and show them in a Django application.",
+    work: "I built a university project with Django, Python, Requests and Beautiful Soup to gather offer details such as titles, prices, stores, ratings, images and source links. The Products model uses SQLite, and the supplied templates present saved offers in a web page.",
+    sections: [
+      {
+        heading: "Turn listing pages into saved offers",
+        body: "The scraper requests Slickdeals results and parses the page markup before saving product details through the Django model. The approach depends on the site's page structure and network access, so changes to the source page or missing fields need to be handled.",
+      },
+      {
+        heading: "Repair the project package before running",
+        body: "The supplied archive is missing the amznDeals settings and root URL package referenced by manage.py. Those Django project files need to be restored or recreated before migrations and a local run can work. The included SQLite database contains development users and sessions.",
+      },
+    ],
+  },
+  {
+    projectSlug: "42-bank-account-system",
+    slug: "bank-account-system-project",
+    title: "Managing account records from a C++ console",
+    text: "The Bank Account System brings common account-record actions into a menu-driven Windows console program.",
+    work: "I built a C++ program for creating and maintaining account-holder records. Users can deposit or withdraw funds, check a balance, and list, update or delete account records through the menu. The program stores records in a linked list while it is running.",
+    sections: [
+      {
+        heading: "Keep everyday operations in one menu",
+        body: "The menu groups account management and balance operations into a simple console flow. The source is split across the account definitions and main menu code, with a Visual Studio solution for a Windows build.",
+      },
+      {
+        heading: "Understand what the demonstration stores",
+        body: "Account records are held in memory and are cleared when the program closes. File or database persistence has not been implemented. The supplied project targets the Win32 platform and an older Visual C++ toolset, so a newer Visual Studio installation may need retargeting.",
+      },
+    ],
+  },
+  {
+    projectSlug: "43-bus-reservation-system",
+    slug: "bus-reservation-system-project",
+    title: "Configuring buses and issuing seat tickets",
+    text: "The Bus Reservation System models a basic route, schedule and seat booking flow in a Windows console.",
+    work: "I built a menu-based C++ program for entering bus details, driver names, routes, schedules and fares, then reserving passenger seats and displaying a ticket. The demonstration has five bus slots with 32 seat positions on each bus.",
+    sections: [
+      {
+        heading: "Move from bus setup to a ticket",
+        body: "An administrator can install bus details through the setup menu. A customer can then select a bus and seat, enter passenger details and generate a ticket showing the fare. The program uses a fixed demo password for the admin menu.",
+      },
+      {
+        heading: "Treat bookings as a prototype",
+        body: "Bus data and reservations reset when the program exits. Seat 10 is displayed as 10, but reservation and ticket lookups use 0 for that position, so the numbering needs correction before reliable bookings. The source also uses Windows console functions such as conio.h and getch().",
+      },
+    ],
+  },
+  {
+    projectSlug: "44-lahore-graphic-solutions-website",
+    slug: "lahore-graphic-solutions-website-project",
+    title: "Presenting a design studio and its work",
+    text: "The Lahore Graphic Solutions site introduces the company's services, clients and portfolio through a responsive promotional website.",
+    work: "I built a responsive frontend with HTML, CSS, JavaScript, Bootstrap and jQuery. It brings service descriptions, client logos, feature highlights, portfolio work and contact details together, with animated content and a rotating showcase.",
+    sections: [
+      {
+        heading: "Make the portfolio easy to browse",
+        body: "The page uses a rotating showcase for visual work and links out to a Google Drive gallery. Keeping the client assets beside the page lets the carousel and other site imagery load from the static website.",
+      },
+      {
+        heading: "Serve the static site and contact links",
+        body: "The site is published with GitHub Pages and provides phone and email links. Several service and feature cards still have placeholder destinations, and access to the gallery depends on its Google Drive sharing settings. A working form would need a separate submission service.",
+      },
+    ],
+  },
+  {
+    projectSlug: "45-intecht-agency-website",
+    slug: "intecht-agency-website-project",
+    title: "Building a multi-page agency website",
+    text: "The InTechT site organizes agency services, portfolio work and company information into a static multi-page frontend.",
+    work: "I assembled pages for web design, web applications, mobile development, UI/UX, web scraping and content writing, along with portfolio, about, team, FAQ and contact sections. The site uses HTML, CSS and JavaScript with shared styles, scripts, imagery and vendor libraries.",
+    sections: [
+      {
+        heading: "Give the agency sections their own pages",
+        body: "The separate service and information pages make the site easier to navigate than a single long landing page. Portfolio pages let visitors browse work and open a project detail layout.",
+      },
+      {
+        heading: "Note what the static deployment supports",
+        body: "The website is hosted on GitHub Pages. Contact and FAQ forms reference a PHP handler that is not included, and newsletter forms are placeholders, so those forms cannot submit as supplied. Portfolio cards currently share one detail page.",
+      },
+    ],
+  },
+  {
+    projectSlug: "46-maze-logistics-website",
+    slug: "maze-logistics-website-project",
+    title: "Introducing Maze Logistics in Dutch",
+    text: "The Maze Logistics website presents company information and services through a compact Dutch-language static site.",
+    work: "I built the homepage, company information and service overview using HTML, CSS, Bootstrap and local images. Shared navigation and branding carry across the pages, while a separate quote-request page provides a place for that workflow to grow.",
+    sections: [
+      {
+        heading: "Keep the pages and assets together",
+        body: "The site is a static set of HTML pages with local images and shared frontend resources. It can be previewed with a local static server and is deployed with GitHub Pages.",
+      },
+      {
+        heading: "The quote request is still a placeholder",
+        body: "The supplied raq.html page is marked as under development and has no request form. The footer provides email, phone and WhatsApp contact links; accepting quote requests through the site would require a form and a submission service.",
+      },
+    ],
+  },
+  {
+    projectSlug: "47-meganews",
+    slug: "meganews-project",
+    title: "Designing a PHP news-site prototype",
+    text: "MegaNews lays out the public and administration screens of a news website with sample article content.",
+    work: "I built PHP page templates for article listings, individual stories, categories, authors and search, plus admin screens for managing posts, categories and users. Shared header, footer and sidebar files keep the page structure consistent.",
+    sections: [
+      {
+        heading: "Explore the reader-facing pages",
+        body: "The public layouts show several ways to browse sample news: the homepage, a category listing, an author page, search results and an individual article. The prototype can be previewed locally with PHP's built-in development server.",
+      },
+      {
+        heading: "Connect the prototype to application logic",
+        body: "The supplied pages use sample content and there is no database schema or backup. Admin sign-in, sign-out, form handling and delete actions still need server-side implementation before the screens can manage stored articles or user accounts.",
+      },
+    ],
+  },
+  {
+    projectSlug: "48-paigham-messaging-project",
+    slug: "paigham-messaging-project",
+    title: "Creating a PHP messaging experience",
+    text: "Paigham combines account pages, profile image uploads and chat components backed by a MySQL-compatible database.",
+    work: "I built a university messaging project using PHP and mysqli. It includes registration and sign-in pages, account settings, profile image uploads and chat, with the user list polling for online status and unread-message counts.",
+    sections: [
+      {
+        heading: "Connect accounts, profiles and chats",
+        body: "The app's PHP pages connect users to account and chat workflows, and the database connection code creates or checks the users and users_chat tables. A local preview needs PHP with mysqli and a MySQL-compatible database configured for the project.",
+      },
+      {
+        heading: "Keep deployment work in view",
+        body: "The supplied archive has no database backup or sample logins, and one audio file referenced by the home page is missing. Password storage, database queries and upload handling need review before public use. GitHub Pages cannot run this PHP and database application.",
+      },
+    ],
+  },
 ];
 
 export const notes = projectNotes.map(({ projectSlug, slug = projectSlug, ...copy }) => {
