@@ -9,7 +9,7 @@ I work across Odoo Community and Enterprise, with hands-on development across Od
 
 **Live website:** [m-zaid-777.github.io/zaid-portfolio](https://m-zaid-777.github.io/zaid-portfolio/)
 
-The portfolio presents my professional experience, selected client projects, technical skills, education and contact information.
+The portfolio presents my professional experience, technical skills and education. The [Work archive](https://m-zaid-777.github.io/zaid-portfolio/work/) contains 40 projects, with a work description and a corresponding [project note](https://m-zaid-777.github.io/zaid-portfolio/writing/) for each one.
 
 ## Selected Project Work
 
@@ -28,9 +28,11 @@ The portfolio presents my professional experience, selected client projects, tec
 
 Additional work includes CRM and SSO integrations, field service, warehouse synchronization, payment gateways, logistics portals, helpdesk, reporting, server relocation and Odoo version migration. Project descriptions are summarized for confidentiality.
 
+The [Byte ERP migration](https://m-zaid-777.github.io/zaid-portfolio/work/34-byte-erp-odoo-20-migration/) covers addon compatibility work and selected checks. Full Odoo 20 acceptance testing is still pending.
+
 ## Professional Experience
 
-### Senior Odoo Developer at Byte Legions
+### Senior Odoo Developer at [Byte Legions](https://bytelegions.com/)
 **July 2025 – Present · Lahore, Pakistan**
 
 - Develop and maintain Odoo Community and Enterprise solutions across client projects.
@@ -49,7 +51,7 @@ Additional work includes CRM and SSO integrations, field service, warehouse sync
 
 - **Odoo & ERP:** Odoo Community and Enterprise, custom addons, ORM, OWL, QWeb, POS, MRP, Accounting, Inventory, Sales, CRM, HR and reports.
 - **Programming & APIs:** Python, JavaScript, Django, Django REST Framework, REST APIs, XML-RPC and third-party integrations.
-- **Data & Frontend:** PostgreSQL, MySQL, XML, HTML, CSS, SCSS, Bootstrap, jQuery and Charts.js.
+- **Data & Frontend:** PostgreSQL, MySQL, XML, HTML, CSS, SCSS, Bootstrap, jQuery and Chart.js.
 - **Reporting & Analytics:** PDF and Excel reporting, NumPy, Pandas, Matplotlib and Seaborn.
 - **AI & Machine Learning:** TensorFlow, machine learning and natural language processing.
 
@@ -67,6 +69,7 @@ Additional work includes CRM and SSO integrations, field service, warehouse sync
 
 - **Email:** [m.zaidbinkhalid777@gmail.com](mailto:m.zaidbinkhalid777@gmail.com)
 - **Phone:** [+92 313 478 3707](tel:+923134783707)
+- **WhatsApp:** [Available from the portfolio contact page](https://m-zaid-777.github.io/zaid-portfolio/contact/)
 - **LinkedIn:** [linkedin.com/in/zaid-odoo](https://www.linkedin.com/in/zaid-odoo)
 - **GitHub:** [M-Zaid-777](https://github.com/M-Zaid-777)
 - **CV:** [Download PDF](https://m-zaid-777.github.io/zaid-portfolio/Zaid-Bin-Khalid-CV.pdf)
@@ -77,7 +80,7 @@ Additional work includes CRM and SSO integrations, field service, warehouse sync
 
 This repository contains the portfolio source and exports a static website. GitHub Pages serves the exported HTML, CSS, JavaScript and assets; no backend server is required.
 
-Install dependencies and start the local development server with:
+Use Node.js 24 and pnpm 11.25.0 to match the deployment workflow. Install dependencies and preview the site at `http://localhost:3000`:
 
 ```sh
 pnpm install --frozen-lockfile
@@ -91,11 +94,18 @@ pnpm build
 pnpm check:export
 ```
 
-The export is written to `out/`. Production builds use the `/zaid-portfolio` base path for GitHub Pages.
+The build generates `out/` and copies the CV from `public/`. Production builds use the `/zaid-portfolio` base path. To preview at the local root, use `pnpm dev`.
 
 ## GitHub Pages Deployment
 
-The workflow in [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) builds the portfolio and deploys `out/` to GitHub Pages whenever `main` changes. GitHub Pages must use **Settings → Pages → Build and deployment → GitHub Actions**.
+The workflow in [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) builds and checks the static export before it deploys to GitHub Pages. It runs when `main` changes and can also be run manually from the repository's Actions tab. Set the Pages source to **GitHub Actions** under **Settings > Pages > Build and deployment**.
+
+## Updating content
+
+- Edit [`src/data/site.ts`](src/data/site.ts) for profile, experience and contact details.
+- Edit [`src/data/projects.json`](src/data/projects.json) for project summaries and reference links. Project URLs are derived from the row number and title, so changing either can break existing links.
+- Edit [`src/data/notes.ts`](src/data/notes.ts) for the work descriptions on project detail pages and the longer notes under Writing. For a new project, add a note that references its project slug.
+- Replace [`public/Zaid-Bin-Khalid-CV.pdf`](public/Zaid-Bin-Khalid-CV.pdf) to update the site's downloadable CV, then rebuild.
 
 ## Repository Structure
 
