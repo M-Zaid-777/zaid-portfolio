@@ -9,7 +9,7 @@ I work across Odoo Community and Enterprise, with hands-on development across Od
 
 **Live website:** [m-zaid-777.github.io/zaid-portfolio](https://m-zaid-777.github.io/zaid-portfolio/)
 
-The portfolio presents my professional experience, technical skills and education. The [Work archive](https://m-zaid-777.github.io/zaid-portfolio/work/) contains 40 projects, with a work description and a corresponding [project note](https://m-zaid-777.github.io/zaid-portfolio/writing/) for each one.
+The portfolio presents my professional experience, technical skills and education. The [Work archive](https://m-zaid-777.github.io/zaid-portfolio/work/) contains 48 client and university projects, with a work description and a corresponding [project note](https://m-zaid-777.github.io/zaid-portfolio/writing/) for each one. Eight university projects cover web applications, static websites and C++ console programs.
 
 ## Selected Project Work
 
