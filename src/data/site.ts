@@ -6,11 +6,12 @@ export const site = {
   location: "Lahore, Pakistan",
   email: "m.zaidbinkhalid777@gmail.com",
   phone: "+923134783707",
+  phoneDisplay: "+92 313 4783707",
   intro: "I build Odoo systems that fit the way teams work.",
   about: "Over four years of Odoo development across manufacturing, retail, accounting, HR, websites and integrations, including current Odoo 20 migration work.",
   social: {
     linkedin: "https://www.linkedin.com/in/zaid-odoo",
-    github: "https://github.com/Zaid-777",
+    github: "https://github.com/M-Zaid-777",
   },
   specialties: [
     { title: "Odoo applications", description: "Sales, inventory, manufacturing, POS, accounting, HR, CRM and websites." },
