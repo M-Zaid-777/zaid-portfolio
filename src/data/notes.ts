@@ -787,6 +787,7 @@ export const notes = projectNotes.map(({ projectSlug, slug = projectSlug, ...cop
     ...copy,
     slug,
     project: project.title,
+    projectCategory: project.category,
     projectHref: `/work/${project.slug}/`,
   };
 });
