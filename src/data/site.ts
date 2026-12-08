@@ -1,6 +1,6 @@
 const basePath = process.env.NODE_ENV === "production" ? "/zaid-portfolio" : "";
 
-export const byteLegions = { name: "Byte Legions", url: "https://bytelegions.com/" } as const;
+export const byteLegions = { name: "Byte Legions", url: "https://bytelegions.com/" };
 
 export const site = {
   name: "Zaid Bin Khalid",
