@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { ProjectClient } from "@/components/ProjectClient";
 import { notes } from "@/data/notes";
 import { projects } from "@/data/projects";
 import { site } from "@/data/site";
@@ -37,7 +38,7 @@ export default async function ProjectPage({ params }: Props) {
     <Link className="back-link" href="/work/">← All projects</Link>
     <div className="project-page-heading"><div><p className="eyebrow">{project.category.toUpperCase()} / PROJECT {String(project.id).padStart(2, "0")}</p><h1>{project.title}<span className="accent-dot">.</span></h1></div><p>{project.description}</p></div>
     <div className={`project-hero-graphic tone-${project.id % 4}`} aria-label={`${project.category} project illustration`} role="img"><span>{String(project.id).padStart(2, "0")}</span><strong>{project.category}</strong><i aria-hidden="true" /></div>
-    <div className="project-page-info"><div><span>CLIENT / CONTEXT</span><p>{project.client}</p></div><div><span>AREA OF WORK</span><p>{project.category}</p></div>{project.links.length > 0 && <div><span>REFERENCE</span><p>{project.links.map(link => <a key={link.url} href={link.url} target="_blank" rel="noopener noreferrer">{link.label} ↗</a>)}</p></div>}</div>
+    <div className="project-page-info"><div><span>CLIENT / CONTEXT</span><p><ProjectClient client={project.client} /></p></div><div><span>AREA OF WORK</span><p>{project.category}</p></div>{project.links.length > 0 && <div><span>REFERENCE</span><p>{project.links.map(link => <a key={link.url} href={link.url} target="_blank" rel="noopener noreferrer">{link.label} ↗</a>)}</p></div>}</div>
     {note && <section className="project-feature-note">
       <h2>What I worked on</h2>
       <p>{note.work}</p>
