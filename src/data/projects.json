@@ -3,7 +3,7 @@
     "Fresh Meat",
     "Byte Legions · Pakistan / UK",
     "Manufacturing",
-    "Odoo 19 manufacturing and fulfillment work across barcode palletizing, secondary units, lot traceability, carton labels and supplier receiving. Extended the packing-station screen, scale input options, supplier onboarding, B2B ordering and Fresho and Track-POD integration workflows."
+    "Odoo 19 manufacturing and fulfillment work across barcode palletizing, secondary units, lot traceability, carton labels and supplier receiving. Extended the packing-station screen, scale input options, supplier onboarding, B2B ordering and Fresho and Track-POD integration workflows.", ["Project reference", "https://freshmeats.odoo.com"]
   ],
   [
     "DTF Transfer Management · Jake Owen",
@@ -21,7 +21,7 @@
     "OneEightyOne theme · Stefan",
     "Byte Legions · Odoo 19",
     "Web & portals",
-    "Built an Odoo 19 website theme with SCSS design tokens, 15+ responsive QWeb snippets, a mega menu, showcase and careers pages, carousels and website-builder options. Updated the careers widget for Odoo's newer interaction framework and tested its dynamic job listings."
+    "Built an Odoo 19 website theme with SCSS design tokens, 15+ responsive QWeb snippets, a mega menu, showcase and careers pages, carousels and website-builder options. Updated the careers widget for Odoo's newer interaction framework and tested its dynamic job listings.", ["Project reference", "https://www.oneeightyone.com/"]
   ],
   [
     "LiveInHelper · Raza Hasan",
