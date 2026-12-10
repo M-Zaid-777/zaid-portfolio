@@ -2,7 +2,7 @@ import Link from "next/link";
 import { projects } from "@/data/projects";
 import { site } from "@/data/site";
 
-const featuredProjects = [1, 34, 35, 4].map(id => projects.find(project => project.id === id)!);
+const featuredProjects = [1, 4, 11, 19, 27, 28].map(id => projects.find(project => project.id === id)!);
 
 export default function Home() {
   return <main id="main">
