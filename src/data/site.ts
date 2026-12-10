@@ -31,7 +31,7 @@ export const site = {
   recognition: [
     { label: "Employee of the Year, Visiomate, 2024", url: "" },
     { label: "Employee of the Month, Visiomate, May 2024", url: "" },
-    { label: "Recognized by Visiomate for team leadership", url: "https://www.linkedin.com/posts/visiomate_visiomate-topteamlead-mobileapp-activity-7206250502437629952-khQV" },
+    { label: "Recognized by Visiomate for contributing as a team member", url: "https://www.linkedin.com/posts/visiomate_visiomate-topteamlead-mobileapp-activity-7206250502437629952-khQV" },
     { label: "Artificial Intelligence: Machine Learning and Deep Learning, NAVTTC", url: "" },
   ],
   cv: `${basePath}/Zaid-Bin-Khalid-CV.pdf`,
