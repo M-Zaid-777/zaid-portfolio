@@ -1,4 +1,4 @@
-const basePath = process.env.NODE_ENV === "production" ? "/zaid-portfolio" : "";
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? (process.env.NODE_ENV === "production" ? "/zaid-portfolio" : "");
 
 export const byteLegions = { name: "Byte Legions", url: "https://bytelegions.com/" };
 
@@ -35,6 +35,6 @@ export const site = {
     { label: "Artificial Intelligence: Machine Learning and Deep Learning, NAVTTC", url: "" },
   ],
   cv: `${basePath}/Zaid-Bin-Khalid-CV.pdf`,
-  url: "https://m-zaid-777.github.io/zaid-portfolio",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://m-zaid-777.github.io/zaid-portfolio",
   description: "Portfolio of Zaid Bin Khalid, a senior Python and Odoo developer in Lahore, Pakistan.",
 } as const;
